@@ -1,4 +1,6 @@
 # Surge rule set converted from NEW RULS.rtf
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-KEYWORD,muse
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,ig.me
