@@ -1,5 +1,15 @@
 # Surge rule set converted from NEW RULS.rtf
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,meta-agents-apps.workers.dev
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,vibes.ai
+DOMAIN,auth.meta.com
 DOMAIN-KEYWORD,muse
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
